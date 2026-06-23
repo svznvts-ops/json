@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Details</title>
+    <!-- Tailwind ishga tushishi uchun loyihadagi CSS ulanadi -->
+    <link rel="stylesheet" href="./src/style.css"> 
+</head>
+<!-- Sahifa dizayni chiroyli chiqishi uchun body elementiga padding (p-6) va elementlarni tepadan boshlab tekislash (items-start flex-col) klasslari qo'shildi -->
+<body class="bg-gray-100 min-h-screen p-6 flex flex-col items-center justify-start gap-6">
+    
+    <!-- 1. Foydalanuvchining shaxsiy ma'lumotlari chiqadigan joy -->
+    <div id="user-details" class="w-full max-w-4xl"></div>
+
+    <!-- 2. Postlar chiqadigan yangi joy (1-qadamda aytilgan blok) -->
+    <div id="user-posts" class="grid grid-cols-1 md:grid-cols-2 gap-4 w-full max-w-4xl"></div>
+
+    <!-- type="module" imlosi to'g'rilandi -->
+    <script type="module" src="./src/userid.ts"></script>
+</body>
+</html>
